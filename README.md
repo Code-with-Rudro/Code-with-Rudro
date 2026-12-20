@@ -22,7 +22,7 @@ Currently contributing to openSUSE, working on documentation automation, perform
 | --- | --- |
 | [Siva AI Assistant](https://github.com/Code-with-Rudro/siva-ai-assistant) | MCP, RAG and agentic AI |
 | [CarePilot AI](https://github.com/Code-with-Rudro/CarePilot-AI) | AI-powered health document assistance (in development) |
-| **MetroFlow AI (Infosys Springboard)** | AI-powered metro crowd prediction and scheduling, FastAPI and machine learning |
+| [MetroFlow AI (Infosys Springboard)](https://github.com/springboardmentor12233a-tech/Platform-for-Metro-Crowd-Management-and-Scheduling/tree/Rudro-prasad) | AI-powered metro crowd prediction and scheduling, FastAPI and machine learning |
 | [ML Price Predictor](https://github.com/Code-with-Rudro/Reused-product-price-predictor) | Machine learning and REST APIs |
 | [Payment Gateway](https://github.com/Code-with-Rudro/payment-gateway) | Payment integration and webhook verification |
 
